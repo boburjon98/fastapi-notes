@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FastAPI Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside>
+      <header>
+        <h1>Notes</h1>
+        <button id="new" type="button">New</button>
+      </header>
+      <ul id="list"></ul>
+    </aside>
+    <section class="editor">
+      <input id="title" placeholder="Title" maxlength="120" />
+      <textarea id="body" placeholder="Write something…" maxlength="8000"></textarea>
+      <footer>
+        <span id="meta">Select or create a note</span>
+        <div class="actions">
+          <button id="delete" type="button" class="danger" disabled>Delete</button>
+          <button id="save" type="button" disabled>Save</button>
+        </div>
+      </footer>
+    </section>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
